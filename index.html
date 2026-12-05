@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-i18n-meta="home">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moldyr Sharipova — Home</title>
+  <meta name="description" content="Personal website of Moldyr Sharipova, 3rd-year Information Systems student at KBTU. Education, projects, activities, plans and contacts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to main content</a>
+
+  <div class="site">
+    <header class="site-header">
+      <div class="site__inner site-header__inner">
+        <a class="site-title" href="index.html">
+          <span class="rune" aria-hidden="true"></span>
+          Moldyr Sharipova
+          <small data-i18n="common.siteTag">Hero's journey</small>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <span class="lang-switch__label" data-i18n="common.langLabel">Language</span>
+          <button class="lang-switch__btn" type="button" data-lang="kk" aria-pressed="false">KK</button>
+          <button class="lang-switch__btn" type="button" data-lang="ru" aria-pressed="false">RU</button>
+          <button class="lang-switch__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+        <nav class="site-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+            <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="activities.html" data-i18n="nav.activities">Activities</a></li>
+            <li><a href="plans.html" data-i18n="nav.plans">Plans</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="site__inner">
+      <section class="hero">
+        <div class="hero__portrait" role="img" aria-label="Portrait placeholder"></div>
+        <div>
+          <p class="hero__kicker" data-i18n="home.role">3rd-year student, Information Systems</p>
+          <h1>Moldyr Sharipova</h1>
+          <p data-i18n="home.university">KBTU — Kazakh-British Technical University, Faculty SITE</p>
+          <p class="hero__intro" data-i18n="home.intro">My name is Moldyr Sharipova. I study Information Systems at KBTU, and I am moving step by step along my path in technology — from my first lines of code towards cybersecurity.</p>
+        </div>
+      </section>
+
+      <section class="section fade-in" aria-labelledby="sections-title">
+        <h2 id="sections-title" data-i18n="home.sectionsTitle">Explore the path</h2>
+        <p data-i18n="home.sectionsIntro">Choose a section to continue the journey.</p>
+        <div class="path-grid">
+          <article class="card">
+            <h3 data-i18n="home.educationTitle">Education</h3>
+            <p data-i18n="home.educationText">KBTU, Information Systems, 3rd year, and the road that led here.</p>
+            <a href="education.html" data-i18n="nav.education">Education</a>
+          </article>
+          <article class="card">
+            <h3 data-i18n="home.projectsTitle">Projects</h3>
+            <p data-i18n="home.projectsText">Team quests: medical booking, university management, online store.</p>
+            <a href="projects.html" data-i18n="nav.projects">Projects</a>
+          </article>
+          <article class="card">
+            <h3 data-i18n="home.activitiesTitle">Activities</h3>
+            <p data-i18n="home.activitiesText">Hobbies, sport victories and olympiads — the hero's stats.</p>
+            <a href="activities.html" data-i18n="nav.activities">Activities</a>
+          </article>
+          <article class="card">
+            <h3 data-i18n="home.plansTitle">Plans</h3>
+            <p data-i18n="home.plansText">The road ahead: cybersecurity and system administration.</p>
+            <a href="plans.html" data-i18n="nav.plans">Plans</a>
+          </article>
+          <article class="card">
+            <h3 data-i18n="home.contactTitle">Contact</h3>
+            <p data-i18n="home.contactText">One link, no noise: my GitHub profile.</p>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site__inner">
+        <p data-i18n="common.footerNote">Personal website. No cookies, no analytics.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
