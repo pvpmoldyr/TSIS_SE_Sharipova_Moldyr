@@ -3,7 +3,37 @@
    Dark fantasy "hero's journey" theme (mood only).
    Single shared stylesheet, mobile-first, CSS variables, 8px spacing.
    ========================================================================== */
+@font-face {
+  font-family: "HeadingFont";
+  src: url("../assets/fonts/Forum-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
+@font-face {
+  font-family: "BodyFont";
+  src: url("../assets/fonts/Alegreya-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "BodyFont";
+  src: url("../assets/fonts/Alegreya-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "BodyFont";
+  src: url("../assets/fonts/Alegreya-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
 /* ---- Design tokens ------------------------------------------------------ */
 :root {
   /* palette */
