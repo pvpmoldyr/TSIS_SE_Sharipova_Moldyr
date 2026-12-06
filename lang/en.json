@@ -26,7 +26,7 @@
     "skip": "Skip to main content",
     "langLabel": "Language",
     "siteTag": "Hero's journey",
-    "footerNote": "Personal website. No cookies, no analytics.",
+    "footerNote": "Personal website. No analytics or advertising cookies.",
     "backHome": "Back to home"
   },
   "home": {
@@ -165,6 +165,7 @@
     "githubLabel": "My GitHub profile",
     "githubNote": "Opens in a new tab.",
     "privacyTitle": "Privacy",
-    "privacyText": "This website does not use cookies, analytics or tracking. It stores only your chosen language in your browser. The only public link here is my GitHub profile; no phone number, address or email is published."
+    
+    "privacyText": "This website does not use analytics or advertising cookies. Your chosen language is saved only in your browser (localStorage). Fonts are served from this site. The hosting provider may keep technical logs or set technical cookies. Contact is possible only through the GitHub link; messages there are public, and GitHub's own privacy policy applies. Last updated: 06.12.26."
   }
 }
