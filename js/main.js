@@ -31,20 +31,26 @@
       });
   }
 
-  /* Look up a dotted key ("nav.home") in a dictionary. */
-  function lookup(dict, key) {
-    if (!dict) {
+  /* Look up a dotted key ("nav.home" or "education.subject.calculus").
+     Dictionary keys may themselves contain dots (e.g. "subject.calculus"
+     inside "education"), so every possible split point is tried. */
+  function lookup(node, key) {
+    if (node == null || typeof node !== "object") {
       return undefined;
     }
-    var parts = key.split(".");
-    var node = dict;
-    for (var i = 0; i < parts.length; i++) {
-      if (node == null || typeof node !== "object") {
-        return undefined;
-      }
-      node = node[parts[i]];
+    if (typeof node[key] === "string") {
+      return node[key];
     }
-    return typeof node === "string" ? node : undefined;
+    for (var i = key.indexOf("."); i !== -1; i = key.indexOf(".", i + 1)) {
+      var child = node[key.slice(0, i)];
+      if (child != null && typeof child === "object") {
+        var found = lookup(child, key.slice(i + 1));
+        if (found !== undefined) {
+          return found;
+        }
+      }
+    }
+    return undefined;
   }
 
   /* -- language selection (FR-03) ------------------------------------------ */
@@ -100,7 +106,7 @@
   }
 
   function applyMeta(dict, lang) {
-    var titleEl = document.querySelector("title[data-i18n-title]");
+    var titleEl = document.querySelector("title");
     var descEl = document.querySelector('meta[name="description"]');
     var key = document.documentElement.getAttribute("data-i18n-meta") || "home";
     var title = lookup(dict, "meta." + key + ".title");

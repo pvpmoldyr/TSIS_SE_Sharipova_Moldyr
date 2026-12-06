@@ -434,11 +434,10 @@ main {
 .timeline li::before {
   content: "";
   position: absolute;
-  left: calc(-1 * var(--sp-3) + 0px);
+  left: calc(-1 * var(--sp-3) + 1px);
   top: 6px;
   width: 15px;
   height: 15px;
-  transform: translateX(-1.5px);
   background: var(--color-gold);
   clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
   filter: drop-shadow(0 0 8px rgba(232, 184, 92, 0.9));
@@ -665,5 +664,29 @@ main {
   h1 {
     font-size: 2.4rem;
     font-weight: 400;
+  }
+}
+/* Hero with dragon background */
+.hero {
+  position: relative;
+  isolation: isolate;
+  border-radius: 16px;
+  overflow: hidden;
+  padding: 2rem;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(26,14,11,.95) 0%, rgba(26,14,11,.75) 45%, rgba(26,14,11,.2) 100%),
+    url("../assets/img/dragon.png") right center / cover no-repeat;
+}
+@media (max-width: 700px) {
+  .hero::before {
+    background:
+      linear-gradient(rgba(26,14,11,.85), rgba(26,14,11,.85)),
+      url("../assets/img/dragon.png") center / cover no-repeat;
   }
 }
