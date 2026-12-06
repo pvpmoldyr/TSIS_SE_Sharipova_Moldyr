@@ -1,3 +1,4 @@
+
 {
   "meta": {
     "home.title": "Moldyr Sharipova — Home",
@@ -26,7 +27,6 @@
     "langLabel": "Language",
     "siteTag": "Hero's journey",
     "footerNote": "Personal website. No cookies, no analytics.",
-
     "backHome": "Back to home"
   },
   "home": {
@@ -48,11 +48,11 @@
   },
   "education": {
     "title": "Education",
-    "intro": "The path of the hero: from the first school lesson to the university lecture hall.",
+    "intro": "The path of the hero: from school to the university.",
     "timelineKbtuTitle": "KBTU — Kazakh-British Technical University",
     "timelineKbtuText": "Faculty SITE, major Information Systems, 3rd year of study.",
     "timelineSchoolTitle": "School — graduated with Altyn Belgi",
-    "timelineSchoolText": "Finished school with the Altyn Belgi certificate (gold medal) for outstanding academic results.",
+    "timelineSchoolText": "Graduated from school with the Altyn Belgi certificate.",
     "timelineUnidemTitle": "UNIDEM preparatory courses",
     "timelineUnidemText": "One year of UNIDEM courses preparing for the ENT (national entrance exam), taken in parallel with grade 11.",
     "subjectsTitle": "Subjects",
@@ -60,7 +60,7 @@
     "currentTitle": "Currently studying",
     "currentIntro": "Courses of the current semester.",
     "ciscoTitle": "Cisco Networking Academy",
-    "ciscoText": "Self-paced Cisco NetAcad courses in cybersecurity and networking.",
+    "ciscoText": "Cisco NetAcad courses in cybersecurity and networking.",
     "subject.calculus": "Calculus I and II",
     "subject.calculus.desc": "Limits, derivatives and integrals — the mathematical language of change and motion.",
     "subject.linear": "Linear Algebra for Engineers",
@@ -86,7 +86,7 @@
     "subject.web": "Web Development",
     "subject.web.desc": "Building websites and web applications: structure, styling and client-side logic.",
     "subject.kazakh": "Kazakh Language (general and academic)",
-    "subject.kazakh.desc": "Kazakh for general and academic communication.",
+    "subject.kazakh.desc": "Kazakh language for general and academic communication.",
     "current.software": "Software Engineering",
     "current.software.desc": "Systematic development of software: requirements, design, testing and teamwork.",
     "current.cyber": "Cyber Security Fundamentals",
@@ -134,21 +134,21 @@
   },
   "activities": {
     "title": "Activities",
-    "intro": "The hero's stats: what shapes me outside the lecture hall.",
+    "intro": "The hero's stats: what shapes me outside of study.",
     "hobbiesTitle": "Hobbies",
     "hobby.reading": "Reading",
-    "hobby.reading.desc": "Novels and books — other worlds seen through other eyes.",
+    "hobby.reading.desc": "Novels and books.",
     "hobby.games": "Open-world video games",
-    "hobby.games.desc": "Large open worlds, exploration and long storylines.",
+    "hobby.games.desc": "Games with large open worlds.",
     "hobby.sport": "Amateur sport",
-    "hobby.sport.desc": "Regular training for energy and a clear head.",
+    "hobby.sport.desc": "Playing sports as an amateur.",
     "achievementsTitle": "Achievements and events",
     "ach.football.title": "1st place in football among KBTU women's teams",
     "ach.football.desc": "First place in a football tournament among KBTU women's teams.",
     "ach.olympiad.title": "School olympiads: Fundamentals of Law and English",
     "ach.olympiad.desc": "Participation in school olympiads in fundamentals of law and in English.",
     "ach.ripe.title": "RIPE NCC Internet Measurement Day",
-    "ach.ripe.desc": "Attendance at the RIPE NCC Internet Measurement Day event on internet measurements and networking."
+    "ach.ripe.desc": "Attendance at the RIPE NCC Internet Measurement Day event."
   },
   "plans": {
     "title": "Plans",

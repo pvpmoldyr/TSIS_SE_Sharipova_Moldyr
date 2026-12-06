@@ -86,12 +86,9 @@ scope below.
 
 ## Forbidden content
 
-- C-01 No real grades, student ID numbers, dates, awards, numbers or links
-  beyond those stated in the requirements; unverified items stay as
-  `[TO BE CONFIRMED]`.
-- C-02 No phone number, postal address, email or contact form anywhere.
-- C-03 No cookies, analytics, tracking, secrets or private links; no
-  third-party scripts beyond Google Fonts.
-- C-04 No copying of any existing game or website (theme is original mood
-  only) and no use of frameworks, CSS frameworks, animation libraries or
-  build steps.
+- C-01 No phone number, home address, grades, student ID or documents.
+- C-02 Contact only through the public GitHub profile link; no form, no email.
+- C-03 Team projects are labelled "Team" and describe only the owner's own part.
+- C-04 No invented facts, dates, awards, numbers or links. Content not
+  confirmed by the owner is not published; no placeholders remain in the
+  released pages.
