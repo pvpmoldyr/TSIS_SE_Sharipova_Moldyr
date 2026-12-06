@@ -23,10 +23,9 @@
   },
   "common": {
     "skip": "Негізгі мазмұнға өту",
-    "langLabel": "Тіл",
+    
     "siteTag": "Баһадүр жолы",
     "footerNote": "Жеке сайт. Cookie және аналитика жоқ.",
-    "placeholderRole": "[TO BE CONFIRMED]",
     "backHome": "Басты бетке оралу"
   },
   "home": {

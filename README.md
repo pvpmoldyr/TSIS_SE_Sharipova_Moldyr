@@ -19,7 +19,7 @@ Kazakh (KK), Russian (RU), English (EN).
 - Dark fantasy styling: CSS hexagon background, glowing card borders, ember
   particles, fade-in on scroll, glowing vertical timeline on the Education
   page. `prefers-reduced-motion` disables the animations.
-- Unverified content is shown as `[TO BE CONFIRMED]`.
+- Unverified content was marked as a placeholder during development; none remains in the published pages
 
 ## Structure
 

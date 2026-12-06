@@ -9,7 +9,7 @@
 
   var SUPPORTED = ["kk", "ru", "en"];
   var DEFAULT_LANG = "en";
-  var STORAGE_KEY = "lang"; // FR-04 privacy: only this key, only a language code
+  var STORAGE_KEY = "lang"; // NFR-04 privacy: only this key, only a language code
 
   /* -- i18n: dictionary cache --------------------------------------------- */
   var dictionaries = {}; // lang -> object
@@ -100,7 +100,7 @@
       if (text === undefined) {
         text = ""; // never show a raw key
       }
-      // FR-05 security: textContent only, no innerHTML
+      // NFR-05 security: textContent only, no innerHTML
       els[i].textContent = text;
     }
   }
@@ -120,21 +120,32 @@
     document.documentElement.setAttribute("lang", lang); // NFR-03
   }
 
+  /* English is always loaded first so the fallback (FR-11) is available.
+     <html lang> and the active button follow the language that really
+     loaded. */
   function setLanguage(lang, fromSwitcher) {
-    return fetchDictionary(lang)
+    return fetchDictionary(DEFAULT_LANG)
       .catch(function () {
-        return fetchDictionary(DEFAULT_LANG); // FR-11: missing file -> English
+        return null;
       })
-      .then(function (dict) {
-        applyTranslations(dict);
-        applyMeta(dict, lang);
-        if (fromSwitcher) {
-          saveLang(lang);
-        }
-        updateLangButtons(lang);
-      })
-      .catch(function () {
-        /* both loads failed: leave the hard-coded English markup as is */
+      .then(function (enDict) {
+        return fetchDictionary(lang)
+          .catch(function () {
+            return null;
+          })
+          .then(function (dict) {
+            var active = dict || enDict;
+            if (!active) {
+              return; // both failed: keep the hard-coded markup
+            }
+            var used = dict ? lang : DEFAULT_LANG;
+            applyTranslations(active);
+            applyMeta(active, used);
+            if (fromSwitcher && dict) {
+              saveLang(lang);
+            }
+            updateLangButtons(used);
+          });
       });
   }
 

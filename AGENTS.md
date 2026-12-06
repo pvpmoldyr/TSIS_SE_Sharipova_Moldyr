@@ -58,7 +58,7 @@ scope below.
   Altyn Belgi, one year of UNIDEM in parallel with grade 11; no grades, no
   student ID (FR-05).
 - AC-06 Three project cards, each with title, description, technologies,
-  role `[TO BE CONFIRMED]`, a "Team" badge and the GitHub profile link (FR-06).
+  role, Each project card shows the owner's own role, a Team or Individual badge and the GitHub profile link (FR-06)
 - AC-07 Activities shows the three hobbies, 1st place in football among KBTU
   women's teams, school olympiads (law, English), RIPE NCC Internet
   Measurement Day (FR-07).
@@ -70,7 +70,7 @@ scope below.
 - AC-10 All visible text is in `lang/*.json` via `data-i18n` (FR-10).
 - AC-11 Missing key or file falls back to English; never blank, never a raw
   key (FR-11).
-- AC-12 Unverified content appears as `[TO BE CONFIRMED]` (FR-12).
+- AC-12 Unverified content must be confirmed before release; none remains in the published pages (FR-12)
 - AC-13 Subjects section lists all listed subjects with short descriptions,
   no grades; current courses and Cisco NetAcad courses included (FR-13).
 - AC-14 Each page has meaningful `<title>` and meta description in all three
