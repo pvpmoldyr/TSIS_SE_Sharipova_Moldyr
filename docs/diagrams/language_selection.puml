@@ -1,0 +1,33 @@
+@startuml
+!theme amiga
+title Language selection and switching
+actor Visitor
+participant "HTML page" as Page
+participant "main.js\n(language module)" as JS
+database "localStorage" as LS
+participant "lang/xx.json" as Lang
+
+Visitor -> Page : open any page
+Page -> JS : DOMContentLoaded
+JS -> LS : read "lang"
+alt saved language exists
+  LS --> JS : "ru"
+else no saved language
+  JS -> JS : use browser language\nif kk / ru / en, else en
+end
+JS -> Lang : fetch texts for chosen language
+alt file loaded
+  Lang --> JS : texts
+else error or missing key
+  JS -> Lang : fetch lang/en.json
+  Lang --> JS : English texts
+end
+JS -> Page : fill data-i18n texts,\n<title>, meta description,\n<html lang>
+
+Visitor -> Page : click "KK"
+Page -> JS : setLanguage("kk")
+JS -> LS : save "lang" = "kk"
+JS -> Lang : fetch lang/kk.json
+Lang --> JS : texts
+JS -> Page : update texts, title,\nmeta, html lang, active button
+@enduml

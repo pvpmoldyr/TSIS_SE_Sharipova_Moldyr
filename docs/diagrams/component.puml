@@ -1,0 +1,30 @@
+@startuml
+!theme amiga
+title Personal website components
+
+package "Browser (visitor)" {
+  component "HTML pages\n(6 pages)" as Pages
+  component "style.css\n(theme variables,\nanimations)" as CSS
+  component "main.js\n(language, navigation,\nscroll effects)" as JS
+  database "localStorage\n(language code only)" as LS
+}
+
+package "InfinityFree hosting (htdocs, HTTPS)" {
+  folder "lang" {
+    component "kk.json" as KK
+    component "ru.json" as RU
+    component "en.json" as EN
+  }
+  folder "assets" {
+    component "images and fonts\n(own or licensed)" as Assets
+  }
+}
+
+Pages --> CSS : styles
+Pages --> JS : behaviour
+JS --> LS : read / save language
+JS --> KK : fetch
+JS --> RU : fetch
+JS --> EN : fetch (fallback)
+Pages --> Assets : load
+@enduml
